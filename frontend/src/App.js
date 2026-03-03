@@ -4,7 +4,8 @@ import CTFLogin from './components/CTFLogin';
 import CTFDashboard from './components/CTFDashboard';
 import CTFScoreboard from './components/CTFScoreboard';
 
-axios.defaults.baseURL = "";
+axios.defaults.baseURL = process.env.REACT_APP_API_BASE;
+//axios.defaults.baseURL = "" //Uncomment this and comment out the the previous line when deploying
 axios.defaults.withCredentials = true;
 
 function App() {
@@ -62,7 +63,7 @@ function App() {
         alignItems: 'center', 
         height: '100vh',
         fontFamily: 'monospace',
-        background: 'linear-gradient(135deg, #ffeef8 0%, #ffe0f0 100%)',
+        background: '#1e1e1e',
         color: '#f4f4f4',
         fontSize: '18px'
       }}>
