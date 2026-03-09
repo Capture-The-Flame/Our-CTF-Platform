@@ -7,7 +7,7 @@ class ChallengeSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Challenge
-        fields = ['id', 'title', 'description', 'category', 'points', 'is_active', 'completed']
+        fields = ['id', 'title', 'description', 'category', 'points', 'is_active', 'completed', 'solves_count']
         
     def get_completed(self, obj):
         request = self.context.get('request')

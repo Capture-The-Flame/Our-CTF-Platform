@@ -5,7 +5,7 @@ from .models import Challenge, UserChallenge
 class ChallengeSerializer(serializers.ModelSerializer):
     completed = serializers.SerializerMethodField()
     points = serializers.SerializerMethodField()
-    artifact_url = serializers.SerializerMethodField()  # KEEP THIS!
+    artifact_url = serializers.SerializerMethodField()  
 
     class Meta:
         model = Challenge
@@ -16,6 +16,7 @@ class ChallengeSerializer(serializers.ModelSerializer):
             'prompt',
             'category',
             'points',
+            'solves_count',
             'is_active',
             'completed',
             'hint_1',

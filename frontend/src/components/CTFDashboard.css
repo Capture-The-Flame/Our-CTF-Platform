@@ -286,6 +286,13 @@ body, html {
   line-height: 1.6;
 }
 
+.challenge-solves {
+  font-size: 16px;
+  font-weight: 700;
+  margin-top: 10px;
+  display: block; 
+}
+
 .completion-hearts {
   text-align: center;
   font-size: 28px;

@@ -170,6 +170,7 @@ const CTFDashboard = ({ user, onLogout, onNavigate }) => {
                 <h3 className="challenge-title">{challenge.title}</h3>
                 <p className="challenge-points">{challenge.points}</p>
                 <p className="challenge-category">{challenge.category}</p>
+                <p className="challenge-solves">Solves: {challenge.solves_count}</p>
                 {challenge.completed && (
                   <div className="completion-hearts">
                     Completed!
