@@ -4,8 +4,8 @@ import CTFLogin from './components/CTFLogin';
 import CTFDashboard from './components/CTFDashboard';
 import CTFScoreboard from './components/CTFScoreboard';
 
-// axios.defaults.baseURL = process.env.REACT_APP_API_BASE;
-axios.defaults.baseURL = "" //Uncomment this and comment out the the previous line when deploying
+ axios.defaults.baseURL = process.env.REACT_APP_API_BASE;
+//axios.defaults.baseURL = "" //Uncomment this and comment out the the previous line when deploying
 axios.defaults.withCredentials = true;
 
 function App() {
